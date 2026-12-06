@@ -29,6 +29,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [agent-mcp](https://github.com/iamr0s/agent-mcp) - Cross-platform local Agent MCP host, progressive Sub-MCP gateway & Claude-style GUI/TUI console. (I can only show you the door. You're the one that has to walk through it.)
  * [Agora](https://github.com/newo-ether/Agora) `fdroid` - BYOK LLM client with multi-provider access, agentic workflows, remote control
  * [agy-go](https://github.com/Kailian5922/agy-go) - Android client & on-device runtime for Google Antigravity CLI (agy) — ACP, SSH, MCP phone control, PRoot Ubuntu & Liquid Glass UI
+ * [ai.js-pro](https://github.com/Jdkshen/ai.js-pro)
  * [AiCode](https://github.com/jieapi/AiCode) - 在 Android 上运行的 AI 编程 Agent，内置 Linux 终端与代码编辑器，支持 MCP 协议扩展。
  * [AIDE](https://github.com/ALKYH/AIDE) - 在 Android 手机上编辑 Kotlin、管理 Git 仓库，并用 Termux 和 Gradle 构建、签名与安装应用。
  * [airplay-cast-bridge](https://github.com/Picazsoo/airplay-cast-bridge) - AirPlay to Chromecast speakers from an Android TV / Google TV box, no root. Runs AirConnect's aircast as an app.
@@ -41,7 +42,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) - 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
  * [Android-Battery-Unrestricted-Checker](https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker)
  * [android-display-launcher](https://github.com/seasonyuu/android-display-launcher) - 基于 Shizuku 的 Android 多屏应用启动工具，支持屏幕预览、拼音搜索，将应用启动到外接屏、桌面模式或车联虚拟屏。
- * [Android-Guru-Agent](https://github.com/Ultra-Guru/Android-Guru-Agent) - 🤖 An autonomous AI agent that lives entirely on your Android device — 228 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.
+ * [Android-Guru-Agent](https://github.com/Ultra-Guru/Android-Guru-Agent) - 🤖 An autonomous AI agent that lives entirely on your Android device — 109 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.
  * [android-htop-gui](https://github.com/AndrewChqng/android-htop-gui) - Native Android htop GUI, process monitor & task manager for Root (Magisk/KernelSU), Shizuku & LineageOS — includes bundled arter97/android-htop 3.5.3, top & touch/mouse/keyboard passthrough
  * [Android-Personal-Agent](https://github.com/lzh2034855417-beep/Android-Personal-Agent) - Local-first Android battery and hardware diagnostics. Import Bug Reports, view local explanations, and optionally use your own AI provider. No account required.
  * [android-ram-cleaner](https://github.com/ardia-kun/android-ram-cleaner)
@@ -49,7 +50,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [android-sms-forwarder](https://github.com/2756826865/android-sms-forwarder) - Android 默认短信应用：支持双卡收发、批量/定时发送及 PushPlus、钉钉、飞书、企业微信、邮箱多渠道转发
  * [android-theme-tool](https://github.com/KIDA-Nya/android-theme-tool) - 把 .theme/.mtz/.hwt/.itz 主题包真正装进手机：ColorOS 直接投递，MIUI/华为/荣耀/vivo 交给商店导入；含混搭、快照、体检
  * [AndroidMCP](https://github.com/SixOfFive/AndroidMCP) - MCP Server for android phones and tablets
- * [AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker) - Battery monitor and performance tuner for Android. Live battery stats, health and alarms on any phone; kernel profiles, charge limit and thermal control with root or Shizuku. Kotlin, Jetpack Compose, Material 3.
+ * [AndroidTweaker](https://github.com/c0d3h01/AndroidTweaker) - Battery monitor and performance tuner for Android. Live battery stats, health and alarms on any phone; kernel profiles, charge limit and thermal control with root or Shizuku.
  * [angel-android](https://github.com/CurrenlyDying/angel-android) - angel-android: Run AI agents on Android with Android shell access (Shizuku), a PRoot Linux terminal, and MCP tool support.
  * [animwidget](https://github.com/dlph-Ex/animwidget) - 把视频/动图/图片做成安卓桌面动态组件｜Turn videos/GIFs/images into live Android home screen widgets
  * [anti-dpi-for-russia](https://github.com/igareck/anti-dpi-for-russia) - Anti-DPI-софт для работы Черных Списков VPN в России / Anti-DPI-Software for restoring VPN access in Russia
@@ -65,6 +66,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [AppRotate](https://github.com/hahahaxu1/AppRotate) - 可控制应用旋转方向的App
  * [Arcade](https://github.com/fattdonki/Arcade/) `fdroid` -  A minimal game launcher with a twist
  * [argosy-launcher](https://github.com/rommapp/argosy-launcher) - A native Android client for RomM  for syncing, installing, and launching games on any of your mobile devices
+ * [Aroxagent](https://github.com/Ultra-Guru/Aroxagent) - 🤖 An autonomous AI agent that lives entirely on your Android device — 228 tools · PRoot Ubuntu terminal · bionic memory (cs-mem) · BYO-LLM. No server. No PC.
  * [ArrowLoop](https://github.com/junkerderprovinz/arrowloop) `fdroid` - Two-way sync between your phone and your own storage. No account, no ads.
  * [assistkey](https://github.com/equwal/assistkey) - Hardware key remapper for the Viwoods AiPaper Reader: AI key, volume keys and power, with multi-tap, hold and chords
  * [AstralParty-XingShu](https://github.com/Breezecaresses/AstralParty-XingShu) - Xingshu.hub Web Edition
@@ -83,11 +85,14 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Ava-Pro](https://github.com/knoop7/Ava-Pro) - Ava turns any Android 5+ device into a voice-first Home Assistant kiosk. Native C++ under the hood, so a 10-year-old tablet still listens, talks, and runs the house - with AirPlay-grade audio in every room, all in sync.
  * [AVault](https://github.com/arpanjot-coding/AVault) - AVault - Call Recorder (No Root Required) | Privacy-first, hardware-encrypted audio vault for Android 12-16+. Rootless call recording via Shizuku with AES-256-GCM, biometrics & auto-cleanup.
  * [Axgent](https://github.com/bingxizhe/Axgent) - Android AI agent with accessibility, Shizuku and Root privilege tiers
+ * [Axter](https://github.com/bufanchen121101/Axter) - Axter｜免 Root 的模块化扩展框架。以 Magisk 式模块系统为核心：系统属性注入、开机自启、自定义脚本、运行时模块与数据采集，内置免 Root Xposed 注入引擎与 AI 脚本追踪；设备所有者（DO / PO / DP）为附加能力，提供应用隐藏、挂起、权限管控与一键重启。
  * [AzurPilot-for-Android](https://github.com/wess09/AzurPilot-for-Android) - AzurPilot 安卓版本 基于ALAS-AOS
  * [BA4D](https://github.com/Lumi083/BA4D) - 基于web和Shizuku的安卓点击动效。
  * [baicodex](https://github.com/mubai0122/baicodex) - 全能 Android Agent 工具调用 执行命令 Linux 沙箱；本地 Llama 推理；原生/Shizuku/Root 权限，UI自动化；消息分支、记忆、角色卡、技能、MCP、定时任务；米家、网易云、局域网、多设备协作等
  * [BandLock](https://github.com/nourddinak/BandLock) - Keep Android on fast 5 GHz / 6 GHz Wi-Fi instead of slow 2.4 GHz with the same name. Smart roaming, automatic fallback, no root, no ads. Open source.
  * [BatteryLog](https://github.com/The412Banner/BatteryLog) - Android battery logger with interactive charts, battery health, per-app monitoring (root or Shizuku) and a game HUD overlay.
+ * [BBZQ](https://github.com/HSSkyBoy/BBZQ) - 由 Kotlin 全量编写的哔哩哔哩增强 Xposed 模组
+ * [BD2ToolsBox](https://github.com/Haru762/BD2ToolsBox) - Brown Dust 2 手机端工具箱：mod 转换与装入、攻略阅读、兑换码一键兑换、游戏资源工具等。GPLv3
  * [bdsu-adb-dsu](https://github.com/ayzlol/bdsu-adb-dsu) - bDSU (adb-dsu)  An app/tool that allows you to use DSU via ADB
  * [bedrock-forge](https://github.com/SKJSLCY/bedrock-forge) - 基岩工坊（bedrock-forge）一款在Android系统上运行的Bedrock Dedicated Server管理工具，你可以在app内一键本地部署，和管理你的Minecraft Bedrock Dedicated Server服务器。
  * [better-dpad](https://github.com/dpad-warrior/better-dpad) - Aims to improve dpad navigation in apps that otherwise haven't supported it
@@ -102,6 +107,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [bluedotOFF](https://github.com/mattewbel/bluedotOFF) - Hide the One UI 9 blue location dot only for the apps you choose. No root: uses the phone's own wireless debugging, a PC if you have no Wi-Fi, or Shizuku if you already use it. Undo it from the app. Optional background watch re-hides apps when Android resets them. Home screen widget. 10 languages
  * [blyy](https://github.com/oneroomlife/blyy) - 碧蓝语音是一款专为碧蓝航线玩家设计的语音播放器应用，提供优雅的界面和流畅的用户体验。用户可以浏览舰娘列表、收藏喜爱的角色、播放各种语音台词，并享受精美的视觉效果。
  * [boxscreen](https://github.com/armyja/boxscreen) - 把手机变成安卓盒子：外接屏独立运行应用、鼠标优先操作，大屏看视频/玩游戏/轻办公（扩展屏/投屏/电脑模式） | Phone as an Android TV box: mouse-first external display for video, gaming and light office work
+ * [brik](https://github.com/Hotaro26/brik) - Offline, strict, bypass-resistant Android app blocker using ADB/Shizuku & Device Policy Manager to eliminate digital distractions. 
  * [browser-relay](https://github.com/omersusin/browser-relay) - Cross-engine browser migration for rooted Android: bookmarks, history, cookies, tabs, Firefox Account and extensions.
  * [BTControl](https://github.com/anwesc/BTControl) - 用于测试A2DP/HFP(Headset)设备
  * [BudsFirst](https://github.com/saikiran9185/BudsFirst) - Stop Android from moving your music and calls to every Bluetooth device that connects. Rank your devices; the rest stay connected on standby.
@@ -143,6 +149,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Colemailer](https://github.com/Kleisym/Colemailer) - Telegram userbot: antispam pings, mute modes, folder broadcasts, inline buttons. Python/Telethon + Android APK.
  * [ColorGoogle](https://github.com/joeyandu/ColorGoogle) - Open-source Gemini, Circle to Search and Google Search shortcuts for ColorOS, based on MindTrigger Assist.
  * [ColorOS-Font-Injector](https://github.com/Beicxxxx/ColorOS-Font-Injector) - Free, non-root, locked-bootloader system font injector for ColorOS 15/16 (OnePlus, OPPO, Realme) using double-open TOCTOU inode swap against Theme Store.
+ * [colorplay-next](https://github.com/StrivingRabbit/colorplay-next) - colorplay-next
  * [Complemento-Grafico](https://github.com/welinton-dev/Complemento-Grafico) - Um projeto criado sem derivação de outros projetos sendo criado para ser totalmente gratuito e sem anúncios esta seria uma versão de lançamento acesso antecipado coisas podem mudar 
  * [contigua](https://github.com/marcoslor/contigua) - Mac-style continuity for Android: your phone's apps in native Mac windows, over your home network, with the phone locked.
  * [continuum-chat](https://github.com/Nereviay/continuum-chat)
@@ -167,6 +174,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [debian-on-s23-ultra](https://github.com/tingao/debian-on-s23-ultra) - A Samsung Galaxy S23 Ultra running Debian 13 as a server. The bootloader is locked, so an app re-establishes root after every reboot: Shizuku, CVE-2026-43499, KernelSU Next late-load, then a Debian chroot with sshd. One APK, quickstart, chroot bootstrap, and notes on everything that did not work.
  * [debloat](https://github.com/turkdevprodoctions/debloat) - Android system app manager powered by Shizuku. Open source, ad-free,
  * [Debloater](https://github.com/NaryoStudio/Debloater) - Debloater
+ * [deepal-toolbox](https://github.com/yukiryo/deepal-toolbox) - 深蓝L06工具箱：专为深蓝 L06 车机打造的原生 Kotlin Android 工具箱（应用缩放、横屏锁定、APK 适配与安装、媒体增强、后台恢复、无线 ADB）。
  * [DeepseekHarness-Android](https://github.com/jackwener/DeepseekHarness-Android) - 免 ROOT 免 Termux，一个 APK 在安卓手机上跑 DeepSeek Harness。引擎内嵌 App 进程 · 读屏操作 App · 改系统设置 · 定时/条件自动化 · 可选 Shizuku
  * [DevCodex](https://github.com/Moirania/DevCodex) - DevCodex — Android 原生 AI Agent：多 LLM 提供商（OpenAI 兼容 / Anthropic / Ollama）· Termux/PRoot Linux 沙箱 · 56 种工具调用 · MCP · 深度思考 · Jetpack Compose M3
  * [DevicesTool](https://github.com/macherui/DevicesTool) - Devices Tool - Android flashing and Xiaomi ROM utility
@@ -207,9 +215,11 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Dynamic-Island-](https://github.com/Arusaky/Dynamic-Island-) - Dynamic Island для Android — остров как на iPhone: музыка, звонки, таймеры, оплата. RU/EN
  * [earhop](https://github.com/akbehera5000/earhop) - AirPods Pro 2 and Galaxy Buds2 Pro auto switching between Mac, Windows and Android, plus a universal clipboard and file sharing. Free, no cloud, no account.
  * [earshot](https://github.com/HellzYeahh/earshot) - One Android app for any Bluetooth headset: Bose, Sony, Sennheiser, Soundcore, Skullcandy and more. No account, no internet permission.
+ * [EDITH](https://github.com/EdouardRichard/EDITH) - 与Rokid Glasses连接的全时主动智能Agent
  * [ELSEWHERE](https://github.com/CalciumSparks/ELSEWHERE) - 一台跑在 Android 上的无 Root 位置仪。 用 Shizuku 的 shell 通道把坐标交给系统定位栈，用一张地图、一个准星和一只悬浮摇杆，替身去别处。
  * [endcord-mobile](https://github.com/Endcord/endcord-mobile)
  * [EndercordManager](https://github.com/EnderMythex/EndercordManager)
+ * [ertyu](https://github.com/y3881811-oss/ertyu) - 一个安卓的文件管理器
  * [eSIM-Matrix](https://github.com/hg552/eSIM-Matrix) - eSIM-Matrix: 基于 Android 备用机的远程多国 eSIM 切卡、基带漫游监控、3D 异构海外环境联动（SIM + 代理 + 虚拟定位）与短信/验证码转发网关
  * [esim-on-sim](https://github.com/Vinciepincie/esim-on-sim)
  * [ExtBridge](https://github.com/duppjuzo/ExtBridge) - Root-free Android desktop extension over USB-C with independent display and input.
@@ -288,11 +298,13 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [huawei-eink-reader](https://github.com/pjk2336/huawei-eink-reader) - 墨读：为华为 552×768 四色 NFC 墨水屏定向优化的本地 Android TXT 阅读器
  * [huawei-nfc-eink-android-app](https://github.com/ZhaoGY-N/huawei-nfc-eink-android-app)
  * [hyoban.cc](https://github.com/hyoban/hyoban.cc)
+ * [hyper-privacy](https://github.com/12dora/hyper-privacy) - HyperPrivacy 隐私卫士：适用于 HyperOS 的隐私上报与广告拦截 LSPosed 模块（同时支持Shizuku模式），不影响厂商服务 | Privacy & ad blocker for HyperOS
  * [hyperboost-engine-pro](https://github.com/A-124/hyperboost-engine-pro) - Rootless Android performance booster for gamers: one-tap Master Turbo, live FPS HUD, crosshair overlay and per-game profiles via Shizuku.
  * [HyperCapsule](https://github.com/VaibhLabs/HyperCapsule) - A customizable, iPhone-style Dynamic Island & HyperOS notification capsule experience for Android. Supports Media playback, Google Maps turn-by-turn navigation, Calls, Downloads, and Always-On Permanent Island.
  * [hypercar](https://github.com/fw867/hypercar) - 安卓手机自绘车机UI、小米Carwith、Carlife+通过无线CarPlay投送到车机Android phone-based custom in-car UI, CarWith, and CarLife+ projected to the vehicle's head unit via wireless CarPlay 
  * [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) - Edge gestures for Xiaomi HyperOS, so you can keep the launcher you actually like.
  * [HyperOSFCMFix](https://github.com/Kr328/HyperOSFCMFix) - 本应用为中国大陆 HyperOS 修复 FCM 推送和唤醒问题。(需要 Shizuku)
+ * [HyperRotate](https://github.com/Nastas95/HyperRotate) - An independent Android utility that displays a floating manual-rotation suggestion when Android auto-rotate is locked.
  * [HyperSchedule](https://github.com/Jursin/HyperSchedule) - 一个 HyperOS 风格的 Android 课程表应用
  * [HyperXR](https://github.com/mt-VR/HyperXR) - Free & Open Source Mobile Mixed Reality (MR) and VR Operating System for Android with 6DoF, Hand Tracking, and OpenXR Runtime.
  * [Hz120Switch](https://github.com/Kangmori/Hz120Switch) - ColorOS 120Hz switch via Shizuku: quick-settings tile + home-screen shortcut
@@ -330,7 +342,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [LightFreeze](https://github.com/yudigaga/LightFreeze) - 轻冻 LightFreeze · Android 13+ Root/Shizuku 按需冻结与 API 102 系统事件回冻
  * [limbuscompanylocalizer4android-shizuku](https://github.com/DannyLiTHEBEST/limbuscompanylocalizer4android-shizuku) - 边狱巴士 Shizuku 汉化助手
  * [link](https://github.com/Andromeda-Desktop/link) - Andromeda Link: your Android phone and your Linux desktop as one
- * [Linuxhub](https://github.com/xishanp/Linuxhub) - 面向 Android ARM64 的 Linux 桌面与本地 Agent 运行环境
+ * [Linuxhub](https://github.com/xishanp/Linuxhub) - 无 root 也能接近原生效率。把一台普通 Android 手机直接变成 Ubuntu 24.04 + GNOME 46 桌面：真 glibc 用户态，能 apt、能编译、能跑 VS Code / Claude Code；GPU 直通、本地原生渲染，远程桌面可选。
  * [liquidify](https://github.com/ninocss/liquidify) - Liquid Glass-inspired patches for TIDAL on Android, with a custom patch manager and optional Linn OpenHome playback.
  * [liquidy](https://github.com/janhurn9400/liquidy) - A faithful, measured recreation of a modern iOS-style home screen for Android — Liquid Glass, spring physics, Duo style for foldables
  * [live-subtitle](https://github.com/steve19860004/live-subtitle)
@@ -340,13 +352,14 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [loglens](https://github.com/1764364648/loglens) - 手机上按应用抓 logcat：Shizuku 免 root，Android 16 常驻胶囊可暂停/继续，崩溃与网络问题各有专用链路
  * [loki](https://github.com/TobiasYin/loki) - loki is an ai agent for AYN Thor
  * [lom-desktop](https://github.com/rfdiosuao/lom-desktop) - 麓鸣 Lom — 桌面 AI 工作台：一个总指挥带多个电脑 Agent（Codex、Claude Code、Gemini CLI）和 Android 手机 Agent 协作。Desktop AI workspace: one commander leads computer agents and Android phone agents as a team. Community source, built on AionUi & OpenMinis.
- * [LongLapse](https://github.com/ksrujankanth/LongLapse) - Android app for very long timelapses. Turns phone on for one frame, sleeps between shots, and keeps an old dedicated phone capturing for days, months, or even a year.
+ * [LongLapse](https://github.com/ksrujankanth/LongLapse) - LongLapse is a headless timelapse camera for Android: it wakes on a fixed wall-clock grid, takes one photo, closes the camera and sleeps. Root, Shizuku or ADB; thermal and battery pauses; live transfer to any browser on the LAN. No cloud, no accounts, no video encode. Built for multi-week runs.
  * [LotusAI](https://github.com/xishanp/LotusAI) - 本地 AI 工作站：用 Root/Shizuku 操作 Android，用 LinuxHub 连接本机 Linux 主机。
  * [lounge](https://github.com/Gingerbreadfork/lounge) - Android TV and Google TV launcher, ad-free and open source. A home screen built around what you watch.
  * [lsposed-modules-manager](https://github.com/rushiranpise/lsposed-modules-manager) - An Android app for finding, installing and updating Xposed/Lsposed modules.
  * [LSPrivilege](https://github.com/LSPosed/LSPrivilege)
  * [Lucent](https://github.com/Lucent-Project/Lucent) - Lucent 📝 — Notes, tasks & an AI assistant that respects your privacy 🔒 Encrypted & offline-first ✨
  * [luma](https://github.com/modao7067/luma) - Use Codex, Claude Code, OpenCode and other coding agents on an Android phone. 
+ * [Lumen](https://github.com/mattxslv/Lumen) - A calm, console-style home launcher for Android devices, made for the controller. Selene on Android.
  * [Luwi](https://github.com/Luwi-developers/Luwi) - DSH for Android, built on LittleWhale (dsh ported to Android by Miuzarte)
  * [lvjiang](https://github.com/wanda1416/lvjiang) - 律匠 燕云十六声 自动调律 自动化工具 — 视觉识别 + DSL 工作流 + PyQt6 GUI
  * [lyrics-plus-android](https://github.com/Artriai/lyrics-plus-android)
@@ -392,7 +405,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [monitor-root](https://github.com/kevxngg/monitor-root) - 📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.
  * [monitune](https://github.com/goodeesh/monitune) - Tune your Android display for external monitors. Resolution, UI scale and force landscape via Shizuku/root. Display only, no audio.
  * [MoonCast](https://github.com/meta-tabchen/MoonCast) - One Android app for phone sending and TV receiving: AirPlay, DLNA, GameStream, video framing, themes and trusted-LAN APK transfer. Experimental preview.
- * [morphe-download-helper](https://github.com/GeneralZyonix/morphe-download-helper) - Unofficial APK download helper for Morphe Manager: APKMirror, APKPure, Uptodown, F-Droid and Aptoide fallbacks
+ * [morphe-download-helper](https://github.com/GeneralZyonix/morphe-download-helper) - Unofficial APK download helper for Morphe Manager. Vibe-coded with AI assistance, then reviewed and tested. APKMirror, APKPure, Uptodown, F-Droid and Aptoide fallbacks
  * [mtbtool-android-app](https://github.com/h3nnes/mtbtool-android-app) - Perform bandlock and edit EFS NV items on qualcomm-based Xiaomi devices with root or root-backed Shizuku
  * [mtk-controller](https://github.com/Emotion04/mtk-controller) - 免Root对 MediaTek 芯片进行频率调节，以及其他一些小工具，支持 Sui/Shizuku/Adb 。
  * [MTS Dialer (cz.mts.phone)](https://github.com/martintobola-cz/czmtsphone) `fdroid` - Phone app (calling, blocking, contacts) that you’ll love !
@@ -407,7 +420,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [NeoDhizuku](https://github.com/LixfineMo/NeoDhizuku) - A device owner sharing software based on secondary development of the Dhizuku project
  * [NeriPlayer](https://github.com/cwuom/NeriPlayer) - A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵
  * [NetControl](https://github.com/mimbasher/NetControl) - Block any app from WiFi and mobile data. No VPN, no root, no background service.
- * [NetPilot](https://github.com/katiusu/NetPilot) - Android 14+ 网络制式管家：5G「假满格」或信号过差时自动降回 4G，冷却后自动恢复。双卡独立策略 · Wi-Fi 规则库 · 后台保活 · Tasker 接口。Root 优先 / Shizuku 兜底。
+ * [NetPilot](https://github.com/katiusu/NetPilot) - Android 13+ 网络制式管家：5G「假满格」或信号过差时自动降回 4G，冷却后自动恢复。双卡独立策略 · Wi-Fi 规则库 · 后台保活 · Tasker 接口。Root 优先 / Shizuku 兜底。
  * [netswitch](https://github.com/PanteraGS/netswitch) - Network mode switcher widget for Android
  * [NightBell](https://github.com/Lune796/NightBell) - 夜铃 NightBell — 把 AI 恋人做成能给你打电话的安卓客户端
  * [Nightzuku](https://github.com/kerneldroid/Nightzuku) - Shizuku fork with Material 3 Expressive and Android SDK 37 updates
@@ -427,8 +440,9 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [nyral](https://github.com/aixtin/nyral) - An open-source personal AI agent that lives on your Android phone. On-device long-term memory, SSH remote ops, 25 built-in tools, a browser the agent drives itself. No account, bring your own model key.
  * [O-Pose](https://github.com/fengkaobanli/O-Pose) - OPPO / ColorOS + AirPods + Head Tracking：OPPO ColorOS 16 头部跟踪接管工具，附带空间音频链路取证。  让 AirPods Pro 2 的头动驱动系统空间音频，声场固定正前方。OPPO ColorOS16 Shizuku root head-tracking takeover for AirPods Pro 2, plus spatial audio chain forensics
  * [OhMyMeme-Android](https://github.com/OhMyMeme/OhMyMeme-Android) - 轻量化跨平台表情包管理系统-安卓端
- * [Olyvexis](https://github.com/Kryvanta/Olyvexis) - Android desktop mode with movable windows on external displays or over Wi-Fi, powered by Shizuku.
+ * [Olyvexis](https://github.com/Kryvanta/Olyvexis) - Desktop mode for Android: movable windows with per-window virtual displays on external displays or Wi-Fi browsers via Shizuku, no root.
  * [OmniShizuku](https://github.com/krishna3163/OmniShizuku) - An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools for Android phones, Android TV, and Wear OS.
+ * [one-step](https://github.com/LiuYang-Y/one-step)
  * [one-tap-network-reset](https://github.com/R-Dilipkumar/one-tap-network-reset) - One tap to reset your Android mobile network without airplane mode, plus a 5G status notification per SIM. Kotlin, Shizuku/root.
  * [oneCR](https://github.com/L-Malakar/oneCR) - An all in one silent call recorder.
  * [onehand-touchpad](https://github.com/MWT6433/onehand-touchpad) - 为大屏手机单手操作做的屏幕边缘虚拟触控板：无障碍手势注入，无网络权限，可选 Shizuku 通道
@@ -524,7 +538,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [root-my-puxel](https://github.com/realheckerrr-bit/root-my-puxel) - Standalone private Root My Pixel build with Pixel 7 Pro CP3A.260905.009 support
  * [rootkit](https://github.com/No-World/rootkit) - 越狱助手 · RootKit for Honor Magic9 (CVE-2026-64560 → cred 写 → 自制内核模块 → KernelSU)，Flutter + Shizuku 一键 root
  * [RootlessStore](https://github.com/Resilien-Mobile/RootlessStore) - An open-source, rootless plugin management and runtime platform for the Android ecosystem
- * [RuleDeck](https://github.com/SysAdminDoc/RuleDeck) - Local-first, open-source Android automation with readable rules, honest permission gates, and no account or cloud runtime.
  * [RustRay](https://github.com/azziz1601/RustRay) - Android VPN client SSH VLESS VMess Trojan powered by xray-rust-mobile
  * [RyTuneX-Android](https://github.com/rayenghanmi/RyTuneX-Android) - RyTuneX for Android is a stateless system tuning and debloat engine built with Kotlin and Jetpack Compose, powered by Shizuku (ADB UID 2000) with zero background daemons.
  * [s23-ultimate](https://github.com/FoxxoOwO/s23-ultimate) - LSPosed module + One UI companion app unlocking 15 locked Galaxy S23 Ultra features (Log Video, 4K60 lens switching, 100% JPEG, shutter sound mute, display profiles, Wi-Fi passwords, FLAG_SECURE bypass, battery details, ...)
@@ -556,7 +569,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ShizuPosed](https://github.com/Sharif-bot-cmd/ShizuPosed) - Rootless Xposed Framework
  * [Shortcuts](https://github.com/AVMLOVER/Shortcuts) - An Android Shortcut based on M3E design.
  * [ShutterSoundToggle](https://github.com/soralis0912/ShutterSoundToggle) - Toggle the enforced camera shutter sound through Shizuku
- * [shyncord-](https://github.com/xshyncte/shyncord-)
  * [sidebar](https://github.com/alkisstam/sidebar) - A simple sidebar panel for Android
  * [sift](https://github.com/vyrn0x/sift) - Android debloat & system control — real shell execution via Shizuku/ADB
  * [sim-pilot](https://github.com/OneUI-Mods/sim-pilot) - Galaxy DSDV smart SIM failover with Shizuku and Material 3
@@ -565,12 +577,12 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [simus-updater](https://github.com/lingxi821/simus-updater) - 端上给 TikTok 打补丁并安装的小工具：LSPatch 集成模式 + 内嵌 Xposed 模块（美区 SIM 伪装），保留数据。由 灵曦以茗 制作
  * [skivu](https://github.com/skyjjgw/skivu) - Skivu — 独立开发的 Flutter Android 聊天应用，支持多模型、液态玻璃界面和外观自定义。
  * [Skytasker](https://github.com/KSACH114/Skytasker) - 解决游玩光遇时，每次查看任务要先等待蜡烛收完并消失的痛点，不修改游戏本体&免root
+ * [SleepDown-Schedule](https://github.com/xiaomanjun233/SleepDown-Schedule) - 基于 Jetpack Compose，支持液态玻璃和凝光视效的 Android 课程表
  * [slipstream](https://github.com/cfraz89/slipstream) - Carplay screencasting for linux
  * [slow-1e8](https://github.com/sqyCoder/slow-1e8) - 把自己画的路线变成一段真的 GPS 轨迹，喂给手机上任意跑步软件 · 全网播放破 50 万｜走系统模拟位置 API，不 root、不 hook、不碰任何第三方应用。纯 Java，无需 Gradle。
  * [SmartisanRevival](https://github.com/nt-cubic/SmartisanRevival) - 在新时代设备上体验SmartisanOS特色功能
  * [SnapKey Map](https://github.com/heykay-47/SnapKeyMap) `fdroid` - Map the Oppo Find X9 Snap Key to apps and actions
  * [SnapKeyMap](https://github.com/heykay-47/SnapKeyMap) - Map Oppo's Snap Key to any app or action
- * [SolCube](https://github.com/HerrKaizer/SolCube) - App that brings zero-lag Circle to Search, Gestures, Frame Interpolation, a live FPS-counter, Routines, Shortcuts, Audio Mixing and more!
  * [SonderIcons](https://github.com/Verisonder/SonderIcons) - Every app on a HyperOS phone in one look. No root.
  * [Soul-Knight-Save-Editor](https://github.com/Show-o4210/Soul-Knight-Save-Editor) - 元气骑士本地存档编辑工具。测试时间26年11月22日。适配8.8。有疑问欢迎加群，有空闲时间就会维护更新。
  * [Spatial100D](https://github.com/Chinchuan24/Spatial100D) - Open Source Spatial Audio app for Mac / Windows 10 & 11 / Andriod
@@ -583,14 +595,13 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [StayHiFi](https://github.com/chengzi2333/StayHiFi) - 免 root 蓝牙音质拉满：耳机一连，自动把编码器、采样率、位深写回设备协商上限（LHDC / LDAC / aptX），断连重连不回滚。
  * [stayturgid](https://github.com/djbclark/stayturgid) - Keep wireless ADB (port 5555) and Shizuku alive on Android across reboots — without root
  * [Steam-Nova](https://github.com/GoodJoe-2049/Steam-Nova) - An Lsposed module that enhances Steam for Android with built-in chat, SteamDB integration, Steam Guard tools, and UI improvements.
- * [STmall](https://github.com/Yunanriv-hub/STmall) - Unofficial STmall Android client for campus dorm, water, QR scanner and local BLE door control.
  * [Strata](https://github.com/CluvexStudio/Strata) - An open-source file manager for Android: two panes, archives, APK and DEX editing, a code editor, network storages and an encrypted vault. No ads, no accounts, no tracking.
  * [stream-channeler-android](https://github.com/ryn-cx/stream-channeler-android) - The Stream Channeler app for Android TV, Google TV and Fire TV. It automatically plays your Stream Channeler channels like a real TV channel by opening each video in the streaming app that hosts it.
  * [StretchX](https://github.com/kishi023/StretchX)
  * [suixing](https://github.com/zeng6125-rgb/suixing) - 随行 Suixing —— 手机端 AI Agent（Android · Kotlin + Compose）：读屏、点按、改文件、跑命令，纯本地、无云同步
  * [SunPods](https://github.com/Sisyphusean/SunPods)
  * [sunshine](https://github.com/nanaoniiiii/sunshine) - Sunshine for Android：Android 串流主机，支持硬件编码、音频内录、远程输入与兼容协议的开放接收端；远程输入经 Shizuku 实现。
- * [suzu-ime](https://github.com/1zumiii/suzu-ime) - Suzu：基于 Rime 的开源本地 AI 拼音输入法，支持上下文重排、智能简拼、AI 整句输入与个人化排序。提供 Android 和 macOS 独立客户端，支持接入已有 Rime 方案，输入数据不离开设备。
+ * [suzu-ime](https://github.com/1zumiii/suzu-ime) - Suzu：基于 Rime 的开源本地 AI 拼音输入法，支持上下文重排、智能简拼、AI 整句输入与个人化排序。提供 Android、macOS 与 Windows 原生高性能客户端，输入数据不离开设备。
  * [swipt](https://github.com/swipt-automation/swipt) - The universal iOS automation platform
  * [SysReadout Monitor](https://github.com/AndSni/SysReadout-Monitor) `fdroid` - Everything your phone reveals about itself, as a KDE Konsole terminal
  * [T2EToolbox](https://github.com/eqbirvin/T2EToolbox) - Utility toolbox for the Unihertz Titan 2 Elite (Display Fix, Unified Pull-Down, Volume Mode Switcher, and Flashlight Indicator)
@@ -610,10 +621,10 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [TerminalAppPlus](https://github.com/KawaiiHachimi/TerminalAppPlus) - Standalone Android 17 AOSP Terminal Plus using rootless AVF with development permissions
  * [Tetherbug](https://github.com/xav-ie/Tetherbug) `fdroid` - Your Mac turns on your phone's hotspot when its Wi-Fi disconnects. No taps.
  * [Tidyra](https://github.com/CodeByLiad/Tidyra) - Understand your Android storage. Decide what goes. Nothing happens without your approval. On-device AI, no ads, no trackers.
- * [tiedun](https://github.com/lilining308-prog/tiedun) - Android 应急逃生工具：被锁机病毒/无障碍恶意锁屏控制时，物理按键触发全屏拦截，经 Shizuku/root 删除锁机组件老版本GPL-3.0新版本使用木兰宽松许可
+ * [tiedun](https://github.com/lilining308-prog/tiedun) - 铁盾 tiedun —— Android 锁机应急 · 无障碍护盾：物理按键一键逃生，Shizuku / root 强停·停用·卸载锁机组件，常驻守护防复发。MulanPSL-2.0 开源。
  * [Time-My-Galaxy](https://github.com/MocLG/Time-My-Galaxy) - CVE-2026-98260 timerfd exploit and Shizuku launcher for the Samsung
  * [tmall-miao-android](https://github.com/Greg-Street/tmall-miao-android) - 淘宝活动助手 Android / Shizuku 版：浏览、搜索、应用访问与悬浮控制。
- * [topupbattery](https://github.com/villena/topupbattery) - One-tap 24h override for Google Pixel's 80% charging limit on Android 15+. No root.
+ * [topupbattery](https://github.com/villena/topupbattery) - One-tap 24h override for Google Pixel's 80% charging limit on Android 15+. No root, no drama.
  * [TravelerNote](https://github.com/having5548/TravelerNote) - miyoushe login + Genshin daily check-in (game auto / forum manual) + realtime notes, Android
  * [Trove](https://github.com/BeiChen-CN/Trove) - 开源 多源 的第三方应用商店
  * [Tryptify](https://github.com/tryptz/Tryptify) - This application offers native Android music streaming capabilities, a local player, combined with a visually advanced AutoEq feature for precise audio equalization and an audiophile grade DSP Mixer engine in your pocket.
@@ -622,6 +633,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [tudou-doc](https://github.com/t8871841-gif/tudou-doc) - 个人收集好玩的东东
  * [tutti](https://github.com/LueApp/tutti) - This is an Android app that acts as a unified playlist manager for Chinese music platforms. It does NOT play music itself. Instead, it switches between different apps
  * [TVLauncher](https://github.com/Mahmoud-Elgamal2026/TVLauncher)
+ * [twierdza_telefon](https://github.com/Jack4B/twierdza_telefon)
  * [TwinDesk](https://github.com/InukaAsith/TwinDesk) -  All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
  * [TwinnDroid](https://github.com/starlightjulie/TwinnDroid) - Run multiple copies of any Android app with separate logins. No root. Clone apps with custom names, icons and permissions, extract APKs, and theme it your way.
  * [uhidroot](https://github.com/aapplle/uhidroot) - 基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面
@@ -650,6 +662,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [WacomMapper](https://github.com/sebastianabanto/WacomMapper) - WacomMapper maps the Wacom One by Wacom CTL-472 (USB HID) to global Android stylus input—X/Y, pressure, hover and buttons—using Kotlin, Jetpack Compose and Shizuku; validated on Galaxy Tab S7.
  * [wallhue](https://github.com/SAKTHIVEL280/wallhue) - Material You wallpaper colors for Google apps on Samsung One UI. No root, no background service. Material 3 Expressive, Kotlin + Compose.
  * [warden](https://github.com/abdulsamad/warden) - Switches off Developer options, USB and wireless debugging, and accessibility services while picky apps (banking, payments, ID) are open, and puts everything back when you leave. No root, no internet permission.
+ * [wattwatch](https://github.com/fluxism/wattwatch) - Process Explorer & Battery Drain Forensics for Android powered by Shizuku
  * [wault](https://github.com/bbisgoren/wault) - A wallet for Android: card stack, encrypted card details, loyalty cards, barcodes, NFC. Kotlin, Jetpack Compose.
  * [WearBridgeADB](https://github.com/novakin777/WearBridgeADB) - Wear OS companion for shell and root commands via Shizuku and the Wear Data Layer.
  * [wheelplay](https://github.com/fython/wheelplay) - Android-hosted CarPlay server for local networks
@@ -673,7 +686,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [xper5](https://github.com/Afaqraza12/xper5)
  * [xr-porting-hub](https://github.com/AngelDark92/xr-porting-hub) - A collection of Meta Quest and PICO APKs patched with Morphe for compatibility with Android XR devices, including Samsung Galaxy XR.
  * [yomiku](https://github.com/Badley08/yomiku)
- * [Yomira](https://github.com/heyshaquib/Yomira) - Basically a fork of DropSauce but my flavour of it.
  * [YtBili](https://github.com/ke25019/YtBili) - 哔哩视界 —— 仿 YouTube 界面的哔哩哔哩第三方 Android 客户端（Jetpack Compose）
  * [YukiHub](https://github.com/xm486/YukiHub) - YukiHub is a Galgame management tool for Android that supports synchronization of local games, shortcuts, and play records. The project uses the GPL-3.0 open-source license.
  * [YumeBox](https://github.com/YumeYucca/YumeBox) - これはとあるア-ティフアクトを巡る、ひとつの誓いの物語
@@ -690,6 +702,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
 <details>
 <summary>Non-original content</summary>
 
+ * [-de-](https://github.com/tgvhjtf-crypto/-de-)
  * [AdaptiveHz](https://github.com/shepard639/AdaptiveHz) - Adaptive refresh rate, 120Hz in power saving mode & battery optimizer for Samsung Galaxy
  * [adbSwitch](https://github.com/gaoyilun/adbSwitch) - 快速开关 Android 调试与无障碍等状态以通过应用检测。支持免 root / root / Shizuku 环境，可自定义开关项，支持创建桌面快捷方式、App Shortcut 或通知磁贴一键操作，自动关闭相关功能后再打开目标应用。关闭调试后常驻通知/实时动态状态栏胶囊，点击一键恢复。Quickly toggle Android debugging, accessibility, and other statuses to pass app detection. Supports non-root, root, and Shizuku.
  * [android-agent](https://github.com/AutoDrops/android-agent) - Android AI agent APK releases
@@ -761,7 +774,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Accessibility-Manager](https://github.com/Kamruzzaman-Milton/Accessibility-Manager) - Toggle Accessibility permission for installed apps easily.
  * [agentdroid](https://github.com/xthintain/agentdroid) - Android autonomous coding/ops agent: plugin microkernel, embedded Termux/proot shell, multi-session ReAct loop, SSH client + embedded SSHD, Shizuku/Accessibility bridges. 安卓端原生自主 Agent。原创代码采用 PolyForm Noncommercial 1.0.0（非商业）许可。
  * [ai-usage-companion](https://github.com/896kb/ai-usage-companion) - Claude Code usage limits on the Xiaomi 17 Pro's rear display. · Mirror of https://gitlab.com/896kb/ai-usage-companion — issues and merge requests there.
- * [Air-Ko](https://github.com/Vicyalis/Air-Ko) - 一个基于Rikkahub、Tinycontainer以及Reticle的集成agent控制下的容器环境，可以操控手机，彻底的作为工作台便于大家古法编程和AI协作。
  * [alles](https://github.com/pschmitt/alles) - One bold app for home, tasks and Hermes: Android client + Rust server (Home Assistant, Todoist, Hermes)
  * [AnalogAnchor_NXTPAPER_E-Ink-Pre-Commitment-Mode](https://github.com/arazi-hash/AnalogAnchor_NXTPAPER_E-Ink-Pre-Commitment-Mode) - Just like people hunt for old Pixels for unlimited storage, NXTPAPER phones hide the ultimate digital minimalism secret. This app unlocks the hardware switch for enforced Max Ink pre-commitment and eye-strain-free focus.
  * [AndreyTaskManager](https://github.com/Ahdrej545/AndreyTaskManager)
@@ -769,7 +781,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [android-call-recorder-app](https://github.com/SanjarbekSaminjonov/android-call-recorder-app)
  * [Android-Cryptojaking-Detection](https://github.com/laubriet/Android-Cryptojaking-Detection)
  * [android-dimore](https://github.com/LumaKernel/android-dimore)
- * [Android-FTP-Server](https://github.com/ST-Jie-Ge/Android-FTP-Server) - A GUI client for Android_ Support FTP and FTPS
  * [android-keymapper](https://github.com/kladenets-codes/android-keymapper) - Android: klavye WASD → ekran joystick / dokunma eşleyici (Shizuku + Erişilebilirlik). Root gerekmez.
  * [android-otel-device-agent](https://github.com/code6x/android-otel-device-agent) - Android app that sends device health (battery, power, network, storage, thermal) over OTLP. Configurable; remote config over OpAMP.
  * [Android-Terminal](https://github.com/ChimeraAnt-DEV/Android-Terminal) - Powerful and fast terminal for android.
@@ -792,13 +803,13 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [BoostX](https://github.com/rafin610/BoostX)
  * [BotForge](https://github.com/a2006-dev/BotForge) - Android QQ official bot client
  * [bound-5g](https://github.com/amirmardnai/bound-5g) - MediaTek Dimensity 5G/4G Band Selector & Carrier Aggregation Controller for Android (Non-Rooted)
- * [brik](https://github.com/Hotaro26/brik) - say no to brainrot, reclaim your peace and get back your control over tech.
  * [BTSharing](https://github.com/biliboobrian/BTSharing) - Partage de connexion Bluetooth automatique (Android, Shizuku)
  * [cachalote](https://github.com/ricardojrgpimentel/cachalote) - DeepSeek Harness a correr no telemovel: app Android nativa (root, Shizuku ou embutido)
  * [CallReplay](https://github.com/Uriel1010/CallReplay) - Android call recorder with playable call logs, recording sharing, and Hebrew RTL UI. Independent ShizuCallRecorder fork.
  * [camaps-guardian](https://github.com/Najah69/camaps-guardian) - Watchdog Android qui maintient le Bluetooth et CamAPS FX en vie — pour les personnes diabetiques de type 1 sous boucle fermee
  * [CardFaceStudio](https://github.com/vastmarsh/CardFaceStudio) - 通过 Shizuku 提权替换 OPPO 钱包（com.finshell.wallet）卡面：网格展示、同名替换、自动备份与一键复原
  * [CesiumLoader-Android-Direct](https://github.com/Aperfish/CesiumLoader-Android-Direct) - 吉星派对 Android 模组直装器：Shizuku/root、缓存校验与恢复、触屏控制和模组适配（测试版）
+ * [ChengYan](https://github.com/Quor-a/ChengYan) - 澄言 ChengYan - native Android AI chat client
  * [Chess-Reviewer-](https://github.com/Jaydemodz/Chess-Reviewer-)
  * [Chisto](https://github.com/moseszz007/Chisto) - Chisto — лёгкий менеджер и деблоатер приложений для Android и Android TV. Отключайте и удаляйте системные приложения через Shizuku, root или ADB, без компьютера.
  * [CHK-Agent-Browser](https://github.com/Chasmet/CHK-Agent-Browser) - Navigateur agentique Android intelligent connecté à ChatGPT via MCP. Navigation web, automatisation des sites, gestion des sessions, interactions avec les applications et mises à jour APK automatiques via GitHub Actions.
@@ -819,7 +830,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [dosya-yoneticisi-plus](https://github.com/kokluk/dosya-yoneticisi-plus) - Yarım kalan Android dosya yöneticisi. Vibe coding ile geliştirildi.
  * [DPI-SWITCHER](https://github.com/uniqueappsorg/DPI-SWITCHER)
  * [DPISwitcher](https://github.com/DOTSRIVAL/DPISwitcher)
- * [DriveSanity](https://github.com/byjoelsamuel/DriveSanity)
+ * [DriveSanity](https://github.com/byjoelsamuel/DriveSanity) - Android Auto gauges and OBD2 dashboard: live car stats from a Bluetooth OBD2 scanner and a 0-60 timer
  * [Droid-Mirror](https://github.com/Firebolt9907/Droid-Mirror)
  * [DSH-Ha](https://github.com/weishixiao/DSH-Ha)
  * [DSH-mobile-IDE-withTermux](https://github.com/alen123222/DSH-mobile-IDE-withTermux) - Android 原生编程助手：完整 Termux 环境、DeepSeek Harness Android arm64 适配、多工作区与自定义 API 预设。
@@ -843,6 +854,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [game-boost](https://github.com/bkrohit940-hub/game-boost)
  * [GameCore-BuiltIn](https://github.com/FaaRamadhann/GameCore-BuiltIn) - Non-root Android game booster built on Shizuku: reversible app freeze, crash-safe recovery, floating overlay. No root/Magisk required.
  * [GameStateMonitor](https://github.com/ayudh20/GameStateMonitor) - Android system monitoring app built with Java that provides real-time device information, RAM and storage usage, battery status and temperature, refresh rate detection, and system details through a clean, user-friendly dashboard. Developed using Android Studio and Android SDK APIs.
+ * [GhostTap](https://github.com/stxpaxaig/GhostTap) - Ghost Tap — an Android app that finds nearby devices, connects to them, and puts their controls in plain English. Scan, connect, control. No setup.
  * [GlassLauncher](https://github.com/KarlAgathon/GlassLauncher)
  * [go2servicemode](https://github.com/lots0o0/go2servicemode) - 三星 ServiceMode 启动工具：通过临时 su 发送 keyString，不提供常驻 root 通道
  * [greenify-rea](https://github.com/Unnidentified/greenify-rea) - Greenify. Reborn. 
@@ -851,6 +863,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [He-ll-](https://github.com/raunakpower699-ui/He-ll-) - Vivo
  * [HighwayModeAPP](https://github.com/namdalou/HighwayModeAPP)
  * [hone](https://github.com/maxcodl/hone)
+ * [honor-pad-v8pro-gms](https://github.com/Dytchem/honor-pad-v8pro-gms) - Reproducible native GMS & Google Play Store guide and automation scripts for HONOR Pad V8 Pro (ROD-W09, MagicOS 8 / Android 14) using GhostLock (CVE-2026-43499) and HAware bypass.
  * [hyperos-toolbox](https://github.com/yinerx/hyperos-toolbox) - 给小米手机准备的澎湃 OS 工具合集：助理切换、截图复制到剪贴板（需 Shizuku）
  * [iCam](https://github.com/Gr4nt-cell/iCam) - Beautiful and Powerful Camera app
  * [iCode](https://github.com/itzmejanak/iCode) - A phone-first native Android IDE with a Linux runtime, Git, a terminal, language services, and an AI assistant.
@@ -876,8 +889,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [McpAdbAndroidLogger](https://github.com/N2K02/McpAdbAndroidLogger) - A bridge connector for claude android or others to debug logs on phone. 
  * [meet](https://github.com/QuMinh1526/meet)
  * [mega-equalizer](https://github.com/angelonmx/mega-equalizer) - Ecualizador accesible para Android con presets por dispositivo, TalkBack y actualizaciones verificadas.
- * [mindstop-android](https://github.com/roclee2692/mindstop-android) - 知止 MindStop — 100% Offline, Free & Open-Source Android Self-Control App (App Quotas, Intention Gate, Bedtime Wind-down, Morning Activation, Intentional Shopping)
- * [miniworld](https://github.com/Morgan00GZ/miniworld) - Hide an Android app off-screen so it keeps running in the background, then pop it back as a floating window with one tap.把一个 Android 应用藏到屏幕外继续跑，随时一键唤出成浮窗，用完再收回。
  * [MonExplorateur](https://github.com/JulieRose23/MonExplorateur) - Gestionnaire de fichiers Android Kotlin / Jetpack Compose avec support FTP, Shizuku, Root et mises à jour Obtainium
  * [motowatchdog](https://github.com/adhw-tech/motowatchdog) - Penjaga MediaProvider untuk Motorola Moto G86 Power — mendeteksi loop MediaProvider dan menghentikannya otomatis lewat Shizuku. Tanpa root.
  * [mproj](https://github.com/parhelia512/mproj)
@@ -885,7 +896,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [MukuIsland](https://github.com/azzlantern/MukuIsland) - 面向 Xiaomi HyperOS 4 的高德公交地铁扩展型超级岛模块（支持免 Root 双引擎与 LSPosed Hook）
  * [MuseDash-DLC-Patcher-Android](https://github.com/DerekH-233/MuseDash-DLC-Patcher-Android) - MuseDash（喵斯快跑）Android 免 root 补丁工具：直接在手机上解锁 DLC / 曲包 / 角色，可选解锁等级限制，并备份还原 OBB。
  * [MusicEQ](https://github.com/iboxz/MusicEQ)
- * [My-workspace](https://github.com/aliwakkaf103-collab/My-workspace)
  * [MyDashWheel](https://github.com/ravalosv/MyDashWheel)
  * [mynovo](https://github.com/mynovo98-gif/mynovo)
  * [Nemuri](https://github.com/em2241992/Nemuri) - Nemuri — native Android manga reader built with DropSauce database/parser/extension engine, Nemuri UI, and Neko features.
@@ -1062,7 +1072,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [magic8_pro_air_root](https://github.com/wzkxlll/magic8_pro_air_root) - Honor Magic8 Pro Air (LDY-AN00) temporary root - APK implementation kit
  * [MagicRoot](https://github.com/Aoki-Shinshi/MagicRoot) - MagicRoot: temporary, reboot-cleared root workflow for authorized Android testing (source).
  * [MaidMic](https://github.com/suer781/MaidMic) - 🎤 Android 虚拟麦克风 · 但是不能用（因为我没做好）
- * [MapleSU](https://github.com/FengQiuFQ/MapleSU) - MapleSU source
  * [misura-phone](https://github.com/tareksadi91/misura-phone) - Make your phone agentic
  * [mobileclaw](https://github.com/mobileclaw-agent/mobileclaw)
  * [NetCordon](https://github.com/sachinmandawi/NetCordon) - Rootless Android firewall powered by Shizuku. Auto-cuts background traffic on app close, restores on open. Zero root, zero VPN.
@@ -1070,7 +1079,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [om-mictrans-build](https://github.com/njxne/om-mictrans-build) - Om MicTrans source build
  * [OpenMausBot-Android](https://github.com/zjh1934/OpenMausBot-Android) - OpenMausBot 安卓本地客户端：WebView 壳 + Termux 服务端 + Android link() 兼容补丁
  * [OperitWeb](https://github.com/AAswordman/OperitWeb)
- * [optrace](https://github.com/jksalcedo/optrace) - Track and log hidden Android app permissions beyond the system's 7-day limit.
  * [orangechat-public](https://github.com/gy2021210293-bit/orangechat-public) - OrangeChat source snapshot; see README and LICENSE for upstream terms
  * [PhoneBot-Android](https://github.com/brandlll-lee/PhoneBot-Android) - phonebot 是一名住在你手机里的 AI 伙伴，替你操作手机，处理日常事务。 
  * [pixel-ksu-root](https://github.com/JingMatrix/pixel-ksu-root) - CVE research and exploits to help gaining roots for Pixel devices
@@ -1117,6 +1125,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [android-instrument](https://github.com/Almavj/android-instrument)
  * [android-rust-taskmanager](https://github.com/HusniHeartnet/android-rust-taskmanager) - Task manager for Android written in Rust: memory, CPU, temperatures, processes and startup apps
  * [Andromon-android](https://github.com/Deshan555/Andromon-android)
+ * [com.aurora.store](https://github.com/vomw/com.aurora.store)
  * [cve-2026-64560-a16](https://github.com/Become-ILLUSORY/cve-2026-64560-a16) - CVE-2026-64560 toolkit: Go single-binary toolchain + realme RMX5010 (A16, SM8750) target port
  * [CVE-2026-98260-GhostKey](https://github.com/Feiman55/CVE-2026-98260-GhostKey) - GhostKey - CVE-2026-98260 一键提权工具（Shizuku + NDK Native）
  * [DepthScenes](https://github.com/Steff-LEB/DepthScenes)
@@ -1173,6 +1182,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ble-m3-mapper](https://github.com/guodaxia9527/ble-m3-mapper)
  * [booster](https://github.com/Bulbug/booster)
  * [BOOSTER-ZAAXv](https://github.com/bg561/BOOSTER-ZAAXv) - Android Gaming Booster by ZAAX
+ * [Buds-ai](https://github.com/poonamgoungal98-dev/Buds-ai) - Gamma
  * [cache-cleaner](https://github.com/minhthong2011/cache-cleaner) - Idk
  * [CallSync](https://github.com/CodeCLS/CallSync) - Android app: ask-to-record phone calls, transcribe (DE/EN) with Deepgram, save to Notion
  * [CarPark-Maker](https://github.com/JobsPaul/CarPark-Maker)
@@ -1182,7 +1192,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ClassCalender](https://github.com/jshhe/ClassCalender) - Flutter Android class schedule app with school .xls timetable import, live notifications, and rear-screen display.
  * [ClipGuard](https://github.com/Kamruzzaman-Milton/ClipGuard) - Enable Clipboard Access easily
  * [clipsyncd](https://github.com/chakri192/clipsyncd) - Bidirectional clipboard sync between Mac and Android 
- * [colorplay-next](https://github.com/StrivingRabbit/colorplay-next) - colorplay-next
  * [console_simple_settings_app](https://github.com/Cowlsly/console_simple_settings_app) - This is a simple settings UI and app, it can be applied to all of our apps and our website Cowlsly.com, these settings will give any user basic control over things like volume and colour tint over its own panels; it will also act as an identified for the cowlsly authenticator. console, but that is ab
  * [Cricket-to-T-mobile-Locked-device](https://github.com/mariovillasenorv1-web/Cricket-to-T-mobile-Locked-device) - I tried to make this build to integrate cricket wireless sim to locked  T mobile S25 FE
  * [CsocsOS](https://github.com/frostynumeral/CsocsOS) - A Jetpack Compose Android app focused on system utilities, GitHub tracking, BA content pages, miuix UI and liquid glass-style UI.
@@ -1193,6 +1202,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Device_Monitor](https://github.com/Hasby23/Device_Monitor)
  * [Deviceboostv1.2](https://github.com/luuvandatkhoa10c-source/Deviceboostv1.2)
  * [DraB-Tweak-game-space-](https://github.com/Drabdie/DraB-Tweak-game-space-) - Game tuner and game space with utilites.
+ * [DriftSoluctionXboxController](https://github.com/AnthonyDaniel/DriftSoluctionXboxController)
  * [dsh-agent-android](https://github.com/lippeziny/dsh-agent-android)
  * [dual-audio-zh](https://github.com/SyHugh7/dual-audio-zh) - 双音频输出（Dual Audio）简体中文汉化版：Android 上同时把媒体声音输出到 USB 与蓝牙耳机，基于 xTudoS/dual-audio，GPL-3.0-or-later
  * [Elite-x2](https://github.com/abdulrahman2obaido-netizen/Elite-x2) - Android tool
@@ -1203,6 +1213,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [finance-manager](https://github.com/Y-Unfettered/finance-manager)
  * [Fityah](https://github.com/Refayatul/Fityah)
  * [flashlaunch](https://github.com/issakk/flashlaunch)
+ * [FPA](https://github.com/ZhaoMod/FPA) - FPA框架的克隆仓库
  * [Fps-project](https://github.com/irzanfaelasuh-spec/Fps-project)
  * [FxForge](https://github.com/certier/FxForge)
  * [game-space](https://github.com/kandarlubis31/game-space) - Aplikasi Android pengelola whitelist aplikasi
@@ -1240,13 +1251,14 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Meizu21-RGB-Ring](https://github.com/Vichrov/Meizu21-RGB-Ring)
  * [meu-app-fps](https://github.com/borgstt503/meu-app-fps)
  * [Michael.ff](https://github.com/jeysoncalerocalero-sys/Michael.ff)
+ * [micmask-normal](https://github.com/njxne/micmask-normal) - MicMask fork: basic-permission normal mode voice changer (no Shizuku/ROOT)
  * [MicMask-Thai](https://github.com/hunterklewan/MicMask-Thai) - Unofficial Thai translation of Taocrypt/MicMask 2.1.0 (GPL-3.0). UI, README and manual in Thai.
  * [miniwatts-android](https://github.com/uibooker/miniwatts-android) - miniwatts-android
  * [MinorAssistant](https://github.com/Qokhantr/MinorAssistant)
  * [Modified-Calendar](https://github.com/Yodhan18-dev/Modified-Calendar) - Hehehheh
- * [Modified-Calendar-V2](https://github.com/Yodhan18-dev/Modified-Calendar-V2) - Hehehehehhhheheh
  * [MuruFloat---project](https://github.com/irzanfaelasuh-spec/MuruFloat---project)
  * [my-apps](https://github.com/Tharun-48/my-apps) - just trying to make my ideas into own apps
+ * [My-workspace](https://github.com/aliwakkaf103-collab/My-workspace)
  * [Nase](https://github.com/nastechresearch/Nase) - testing
  * [Neww](https://github.com/emada0360-del/Neww)
  * [njlink](https://github.com/theniteshj/njlink)
@@ -1270,6 +1282,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [PocketRouter](https://github.com/fiozxr/PocketRouter) - an open-source Android networking toolkit for local-network diagnostics and hotspot experiments. It targets Android 16 (API 36), uses Kotlin + Jetpack Compose + Material 3, and has a minimum SDK of Android 8.0 (API 26).
  * [pos_network_test](https://github.com/PaulBaezaDev/pos_network_test)
  * [Prism-File-Explorer](https://github.com/vksp2k7/Prism-File-Explorer) - An Enhanced, feature-rich fork of Prism Explorer made with kotlin.
+ * [ProjectContinuity](https://github.com/UdayKhare09/ProjectContinuity)
  * [pwainstaller](https://github.com/UlyssesZh/pwainstaller) - Android app to install web apps
  * [qingzhou](https://github.com/SrQingChen/qingzhou) - LAN/hotspot ultra-fast secure transfer for Android - Noise E2E encryption, chunked multi-stream, HyperOS island, USB wired parallel
  * [QiNoteAPP](https://github.com/Fq77/QiNoteAPP) - 奇记 QiNote — AI 对话式记账 Android 应用（Kotlin + Jetpack Compose + Room + HyperOS 超级岛）

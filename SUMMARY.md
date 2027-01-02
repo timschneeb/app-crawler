@@ -129,7 +129,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [BD2-Swap-Uncensor](https://github.com/Aoi1227/BD2-Swap-Uncensor) - Shizuku-powered Android tool for Brown Dust 2. Swap illustrations, skill animations and lobby CG across 22 costume pairs. Includes 31 uncensor patches for 14 characters, game folder discovery and local restore options.
  * [BD2ToolsBox](https://github.com/Haru762/BD2ToolsBox) - Brown Dust 2 安卓端工具箱：本地 Mod 预览、转换与装入，内置攻略阅读与兑换码批量领取。
  * [bdsu-adb-dsu](https://github.com/ayzlol/bdsu-adb-dsu) - bDSU (adb-dsu)  An app/tool that allows you to use DSU via ADB
- * [better-keynav](https://github.com/dpad-warrior/better-keynav) - Aims to improve dpad navigation in apps that otherwise haven't supported it
  * [BetterAuto](https://github.com/simoneluconi/BetterAuto) - Custom Android Auto launcher: the Android Auto protocol rewritten from scratch in Kotlin, with a Jetpack Compose car UI (music, phone, notifications, vehicle data, voice).
  * [BetterSuspend](https://github.com/acrylicus/BetterSuspend) - Lets the AYN Thor sleep in deep Doze with the lid closed without killing your suspended game
  * [BFE](https://github.com/The412Banner/BFE) - BFE — standalone Android file manager/explorer (Jetpack Compose) with native archive + GOG-installer extraction, lifted from Bannerlator's in-app File Manager. Sideload-only, GPL-3.0.
@@ -248,7 +247,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [DLA](https://github.com/wuy489934-svg/DLA) - DLA · 本地智能体：装进 Android 手机的本地优先 AI Agent。有人设会说话的 LLM 伴侣 + 能读屏跑命令自检产物的手机 Agent，双区平级。内置 shell/Python/Node/ripgrep，无需 Termux/root，无遥测。Anthropic/OpenAI 双协议，12 供应商预设。Apache-2.0 全量开源。
  * [dns-switch](https://github.com/ch-b-dev/dns-switch) - Turn Android's Private DNS on and off from a Quick Settings tile. No root, no VPN, no internet permission.
  * [DNS-Switcher](https://github.com/FGSeRaser/DNS-Switcher) -   Android-App: stellt das private DNS automatisch je nach geöffnetem Spiel um – AdGuard als Standard, Normal für ausgewählte Spiele.
- * [Dollhouse](https://github.com/Farewell-coder/Dollhouse) - 一间小房子，让喜欢的人偶住进 Android。开源桌宠：悬浮人偶、AI 聊天、记忆管理、近况时间线；支持自定义背景图，卡片是磨砂玻璃。房子是载体，人偶才是主角。
+ * [Dollhouse](https://github.com/Farewell-coder/Dollhouse) - 一间亮着灯的小房子，等着喜欢的角色住进来。Android 桌面宠物与人偶陪伴应用：AI 聊天、长期记忆、朋友圈动态，支持自定义人偶、人设与动作。
  * [download-guard](https://github.com/zhaofan128/download-guard) - 浏览器下载接管：无需 root 的 Android 下载加速、链接嗅探与安装包完整性校验
  * [drainscope](https://github.com/santo1993/drainscope) - Find out which app and which hardware part drains your Android battery. Measured with Shizuku, works rootless with usage stats.
  * [Droidance](https://github.com/ybblab/Droidance) - Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.
@@ -365,7 +364,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ghost-files](https://github.com/Ghostpanter/ghost-files) - Android dual-pane file manager (MT/MiXplorer style): root/Shizuku, SMB/FTP/SFTP/WebDAV with a stall-proof resumable transfer queue
  * [ghostlock-cve-2026-43499-4.19-thyme](https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme)
  * [Gimi](https://github.com/pony-huang/Gimi) - A fully native Android AI assistant: multi-model chat, realtime voice calls, on-device tools, MCP, and APK plugins — all with your own API keys.  完全原生的 Android AI 助手：多模型对话、实时语音通话、设备端工具、MCP 与 APK 插件——全部使用你自己的 API 密钥。
- * [GitApps](https://github.com/lhjyxy/GitApps) - GitApps — 面向全球用户的 Android 开源应用商店：多语言界面、全界面自动翻译、用母语搜外语应用、下载安装更新一条龙；在中国大陆也无需魔法直连 GitHub，体验同样出色。| A global Android app store for GitHub open-source apps: multilingual UI, auto-translation, native-language search, install & updates — and it works great in mainland China without a VPN.
  * [GitHub-Rock](https://github.com/Sayanthrock-Developer/GitHub-Rock) - GitHub Rock: a native Android app to manage repos, issues, PRs, and Actions — plus one-tap Android build workflows, secure APK downloads, and APK inspection. Built with Kotlin, Compose & Clean Architecture.             Your GitHub, natively on Android.
  * [gitswift](https://github.com/shreyagarwal72/gitswift) - Fast, unofficial GitHub client for Android — review PRs, watch Actions, install release APKs, and triage notifications.
  * [GKD-XA](https://github.com/84593320z/GKD-XA) - GKD-X 融合版：界面全面适配 MIUIX 的 GKD-X与GKD-Plus的AI规则生成 App 开屏与弹窗广告（Android / Kotlin Compose）
@@ -422,6 +420,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [HzUnlock](https://github.com/npfp222/HzUnlock)
  * [iCode](https://github.com/itzmejanak/iCode) - A native Android IDE featuring an Ubuntu Linux runtime, advanced code editor, Git integration, built-in terminal, LSP support, multi-provider AI integration, intelligent coding agents, MCP support, voice assistance, and agent-powered phone control end to end. ! ⭐
  * [icon-workshop](https://github.com/diaoshabu-coder/icon-workshop) - Give any Android app a custom-icon launcher entry via Shizuku - no root, original app untouched.
+ * [iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
  * [iDroid-Android](https://github.com/hetianming/iDroid-Android) - iDroid 定制版：苹果首页/IPA管理/边缘手势/GitHub自动更新 · 基于 tiann/iDroid
  * [iDroid-plus](https://github.com/hmascs/iDroid-plus) - 基于上游 tiann/iDroid 的 iDroid+ 0.10 优化与轻量修改版本，针对国产手机修改包名以激发最大性能，更适合中国境内手机使用；同步上游更新不及时实属正常。
  * [iDroid-quest3-visionos](https://github.com/XiaoChen8371/iDroid-quest3-visionos) - Quest 3 standalone visionOS port & OpenXR spatial hand-tracking host based on tiann/iDroid (v0.11.0)
@@ -450,6 +449,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Kizuku](https://github.com/stupidgiraffe/Kizuku) - An open-source Android privilege manager with Shizuku compatibility, an Axeron runtime, and per-app permissions.
  * [Klicker](https://github.com/Protoncracker/Klicker) - Free, open-source autoclicker for Android. 9 modes, floating controller, no ads, no root needed.
  * [klyro](https://github.com/Hitorirt/klyro) - Keyboard and mouse mapper for Android games. No root (Shizuku). Kotlin + Jetpack Compose.
+ * [KomiStore-IPA](https://github.com/yjdxl/KomiStore-IPA) - Komi Store IPA 增强版：基于 Komi Store 的 Android 二次开发，新增 IPA 专区，在 GitHub 上检索并下载 iOS .ipa 安装包
  * [komorebi](https://github.com/aislingheart/komorebi) - A fast, extensible command palette, universal launcher, and Raycast / Vicinae extension runtime for Android.
  * [krfr](https://github.com/kinsonstudio/krfr) - No-root SIM tool: override per-SIM MCC/MNC and carrier name via Shizuku. Liquid Glass / MIUI / Native UI. 免 Root 修改每张 SIM 卡独立的 MCC/MNC 国家码与运营商名称。免 Root 修改每張 SIM 卡獨立的 MCC/MNC 國碼與電信業者名稱。
  * [KRONO](https://github.com/hkfg1527/KRONO) - KRONO · 面向 Wear OS 圆屏手表的腕上独立智能体，支持语音与图文对话、工具审批、MCP 和局域网网页控制台。
@@ -586,7 +586,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Nudge](https://github.com/DarkAspect1/Nudge) - An app that shows edge pops/animation when you press side buttons, a custom volume slider, and two action panels inspired by a concept design is now a reality
  * [Nudge-Edge](https://github.com/DarkAspect1/Nudge-Edge) - An app that shows edge pops/animation for side buttons, a redesigned volume slider, actions & modes panels, and edge handles inspired by a concept design is now a reality
  * [NullBloat](https://github.com/MonuChaudhary14/NullBloat)
- * [nx2arm](https://github.com/zFitness/nx2arm) - A compatibility layer for porting your own Switch games to Android, one game at a time. The game's own code runs on the device; no game content ships here.
  * [nx2arm-c3](https://github.com/josephk24/nx2arm-c3)
  * [nyanime](https://github.com/owouwuiwi/nyanime) - An app for manga and anime
  * [obhod-vps](https://github.com/krammyy/obhod-vps)
@@ -694,6 +693,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [quiet-launcher](https://github.com/devesh1905/quiet-launcher) - A calm, text-only Android launcher: art and music for colour, honest screen time, app blocking, schedules and a gallery-style lock screen.
  * [Quve](https://github.com/nanbeimerco/Quve)
  * [qwenmod](https://github.com/yunran521/qwenmod) - 做一个体积小功能多的手机agent
+ * [Ramen-Time](https://github.com/PaulinoTech1/Ramen-Time) - Kiru-Kiru Ramen
  * [ramrom-emu-manager](https://github.com/ramizarif/ramrom-emu-manager) - Sets up an Android handheld for emulation: emulators, frontends, folders, BIOS checks and health, driven by a controller.
  * [RawS-Music](https://github.com/QFDY-GZC/RawS-Music) - 一款支持USB独占的播放器(A player that supports USB exclusive mode)
  * [RbxFPS](https://github.com/HomuHomu833/RbxFPS) - A basic Roblox FPS Unlocker for Android
@@ -751,14 +751,12 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ShizukuAutoStart](https://github.com/Shroud15/ShizukuAutoStart) - No-root Android helper to auto-restart and keep Shizuku alive after screen lock/unlock. Autostart & watchdog companion for Shizuku Next, thedjchi/Shizuku, Shizuku+ & forks when Wireless Debugging or Shizuku stops on screen off. Material 3, offline, no internet permission.
  * [ShizukuX](https://github.com/qianyumeng0228/ShizukuX) - ShizukuX 是 Shizuku 的增强分支：让普通应用借助 ADB / Root 特权进程直接调用系统级 API，并内置 Dhizuku、Extra API、Root 兼容桥等高级能力。继承自 ShizukuPlus（Apache 2.0）。
  * [ShizuPosed](https://github.com/Sharif-bot-cmd/ShizuPosed) - Rootless Xposed Framework
- * [ShizuShot](https://github.com/Y8765/ShizuShot) - Bypass FLAG_SECURE on Android to take screenshots and record your screen in apps that block capture, such as WhatsApp, Telegram, and Incognito browsers, powered by Shizuku with no root required.
  * [ShizuTalk](https://github.com/yogevx/ShizuTalk) - Call recording for Pixel, transcribed and summarized on the phone. With Shizuku or on its own, no root.
  * [ShutterSoundToggle](https://github.com/soralis0912/ShutterSoundToggle) - Toggle the enforced camera shutter sound through Shizuku
  * [sidebar](https://github.com/alkisstam/sidebar) - A simple sidebar panel for Android
  * [sift](https://github.com/vyrn0x/sift) - Android debloat & system control — real shell execution via Shizuku/ADB
  * [SIM-Air](https://github.com/ken-0819/SIM-Air) - SIM Air（原 NRFR Pro）｜Android 双卡 SIM 国家码与运营商信息管理工具。支持 Shizuku 免 Root 或原生 Root，可按卡槽设置、还原配置并在重启后自动恢复。
  * [sim-pilot](https://github.com/OneUI-Mods/sim-pilot) - Galaxy DSDV smart SIM failover with Shizuku and Material 3
- * [simbridge](https://github.com/ttabouch12/simbridge) - Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.
  * [Simlet](https://github.com/vip458/Simlet) - Android 将 SIM 卡上报的国家码和运营商名称更改各种应用去判断你在哪、用哪家运营商。Simlet 修改的就是这份上报——不写卡、不动基带、不绕过任何鉴权，随时一键还原。
  * [SimRegion](https://github.com/Leon-Ning-san/SimRegion) - 免 Root 修改 Android SIM 国家码 · 适配 Android 17+ 与双卡安全还原 · 硬件规格书美学 + AI 原生审计 CLI | No-root SIM country ISO override for Android 17+ via Shizuku.
  * [simus-updater](https://github.com/lingxi821/simus-updater) - 端上给 TikTok 打补丁并安装的小工具：LSPatch 集成模式 + 内嵌 Xposed 模块（美区 SIM 伪装），保留数据。由 灵曦以茗 制作
@@ -797,7 +795,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [stuff](https://github.com/itselii938/stuff) - The repo for my app
  * [Sudongzai](https://github.com/neverclover/Sudongzai) - 速冻仔 (Sudongzai) — 《明日方舟：终末地》开源安卓端侧战斗辅助工具 (GNU AGPL-3.0)
  * [SugarDot](https://github.com/yan450863-ui/SugarDot) - SugarDot 糖点｜免 Root 的 Android AI 助手。可视化图形交流、手机端全链条编程（制作、打包 APK、安装、更新）、增强视觉脱敏、内置联网搜索与多图源、多供应商模型接入、手机自动化、子代理协作与电脑互联。
- * [SunPods](https://github.com/Sisyphusean/SunPods)
  * [sunshine](https://github.com/nanaoniiiii/sunshine) - Sunshine for Android：Android 串流主机，支持硬件编码、音频内录、远程输入与兼容协议的开放接收端；远程输入经 Shizuku 实现。
  * [Super-Flasher-Advanced](https://github.com/shivrajtode/Super-Flasher-Advanced) - Beta: Flash, sideload and rescue a second Android device over USB OTG — Root / Shizuku / Non-root, no PC needed.
  * [SwipeGap](https://github.com/wskeei/SwipeGap) - Open-source focus tools for Android. Keep the apps. Break the scroll.
@@ -914,7 +911,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Yomira](https://github.com/heyshaquib/Yomira) - Basically a fork of DropSauce but my flavour of it.
  * [YtBili](https://github.com/ke25019/YtBili) - 哔哩视界 —— 仿 YouTube 界面的哔哩哔哩第三方 Android 客户端（Jetpack Compose）
  * [YukiHub](https://github.com/xm486/YukiHub) - YukiHub is a Galgame management tool for Android that supports synchronization of local games, shortcuts, and play records. The project uses the GPL-3.0 open-source license.
- * [YumeBox](https://github.com/YumeYucca/YumeBox) - これはとあるア-ティフアクトを巡る、ひとつの誓いの物語
  * [ZafiroBot](https://github.com/ZafiroBotAss/ZafiroBot) - Este es un asistente que te ayudar a tener todo organizado; programar reuniones, recordatorios, envirar mensajes, leer correos, redactar documentos, etc
  * [zeeho-dashboard-next](https://github.com/lswlc33/zeeho-dashboard-next) - 几何面板 NEXT 官方仓库，使用 KMP 实现跨平台
  * [ZERO-ops](https://github.com/mengchengqi1/ZERO-ops) - Human-readable AppOps for Android (Android 8.0+ / API 26+). 3309 ops in 23 groups, 129 zh-CN labels, dual-channel privilege without root.
@@ -952,7 +948,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Deadcow-App](https://github.com/deadcow-ghw/Deadcow-App) - Transformez votre smartphone en couteau suisse d'expérimentation radio (IR         │ universal DB, BLE, BadUSB, scripts HID) dédié à la communauté cDc et Deadcow. 
  * [disklight-android](https://github.com/REITZG1/disklight-android)
  * [Drawork](https://github.com/bilimamaqiu/Drawork) - On-device Android AI execution kernel (CPython 3.13, Node 26, JGit, Phone-use) + rootless Debian 12 hub for official Codex, DeepSeek DSH & agy.
- * [DriveHub](https://github.com/vincenzociriello91-hub/DriveHub)
  * [emyth](https://github.com/Xiaoyun0629/emyth) - 虚拟世界里独属于你们的传说 — 个人二改
  * [expressive-widgets](https://github.com/memehammad/expressive-widgets)
  * [ExtractKit](https://github.com/Subtle-profound/ExtractKit) - Honor 内核标定 + CVE-2026-98260 提权链（Shizuku + KernelSU late-load），内置 74 条内核 profile
@@ -962,7 +957,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [GameSpace-source](https://github.com/MikoArdiansyah7/GameSpace-source)
  * [HizvShell](https://github.com/monika-miaomiao/HizvShell) - 一个通过shizuku内核二改的Shell权限管理器
  * [hyalineOS](https://github.com/Kostadinosk/hyalineOS) - hyalineOS — Dual-OS Android Suite (OS 1 Metro x Frutiger Aero Lite + OS 2 Root/Shizuku Deep OS), standalone Phone & Messages, pre-included PulseMesh & Live Web Theme Studio
- * [iDroid](https://github.com/xiaobo110/iDroid)
  * [immersive-keyboard-patches](https://github.com/JacksonJones2003/immersive-keyboard-patches) - Immersive Keyboard: a patch for use with Morphe that lets Gboard draw under the camera cutout in landscape
  * [kill-analytics](https://github.com/mkmtho/kill-analytics)
  * [kiraai-phone-assistant](https://github.com/fcll32/kiraai-phone-assistant) - KiraAI 手机助手：Android 无障碍控制、实时语音和截图，手机主动通过 WSS 连接 KiraAI 插件。
@@ -1071,6 +1065,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [dsh-go-android](https://github.com/3265204/dsh-go-android) - DSH Go 的 Android 精简分支，基于 DeepSeek Harness
  * [dsh-go-purge](https://github.com/IlhamRahmadhani/dsh-go-purge) - DSH Go Purge: DSH Go fork with dsh-purge preinstalled, separate package (never overwrites DSH Go)
  * [DSH-Ha](https://github.com/weishixiao/DSH-Ha)
+ * [dsh-lite](https://github.com/q2yz7/dsh-lite) - 一款watch上的Harness 
  * [dsh-status-hud](https://github.com/0year/dsh-status-hud) - DSH 状态条：把 DSH agent 的实时进展显示在 Android 状态栏的滚动条上（手机端用 DSHBox 时随时看到后台在做什么）。Android overlay + Shizuku + DSH 自动推送插件。
  * [DSH-whale-pet-android](https://github.com/Dp-Holo/DSH-whale-pet-android)
  * [DualSenseDeadzone](https://github.com/jkBegginer/DualSenseDeadzone) - System-wide DualSense stick/trigger deadzone for Android via Shizuku + uhid
@@ -1091,7 +1086,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [flight-mode-android](https://github.com/paoloartasensi/flight-mode-android)
  * [Flowborn-](https://github.com/Itzarataka/Flowborn-) - Android app for discovering and reading manga, manhwa, manhua, and light novels across AniList, MyAnimeList, and Kitsu.
  * [fold-mac-sync](https://github.com/andrew-hnn/fold-mac-sync) - Clipboard and notification sync between a Galaxy Z Fold and a Mac over BLE, with LAN fallback
- * [forgedock](https://github.com/43aquarius/forgedock) - Single-binary Rust MCP runtime turning ChatGPT, Gemini, or any MCP client into a full-stack local & multi-node agent with Code/Git, native A11y desktop GUI, CDP browser, Docker ops, and HITL approvals.
  * [Fpsmatters-apps](https://github.com/chitogetsundere-sys/Fpsmatters-apps) - Help you diagnose your gaming performance phone
  * [freezer-haytool](https://github.com/HaYToKoRaZ/freezer-haytool) - Freezer HaYTooL — Lightweight Android app freezer & unfreezer (Root & Shizuku) with 1x1 widgets, snapshot profiles, and local JSON backup.
  * [fullorientlock](https://github.com/moods445/fullorientlock) - 强制方向锁：通过 Shizuku/Root 让系统忽略全屏应用的方向请求（Android / Kotlin）
@@ -1172,7 +1166,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [phone-guard](https://github.com/zjh1934/phone-guard) - 手机自律管控系统：原生 Kotlin 守护 App + Cloudflare Workers 指令中继 + 邮件兜底 + GitHub 私有仓状态归档
  * [pixel-backup-calling](https://github.com/petercpg/pixel-backup-calling)
  * [PrayerBar](https://github.com/AhmetCanArslan/PrayerBar)
- * [Prism-File-Explorer](https://github.com/vksp2k7/Prism-File-Explorer) - An Enhanced, feature-rich fork of Prism Explorer made with kotlin.
  * [Pulse-Remote](https://github.com/zoeyronain/Pulse-Remote) - Controller for Lovense toys with patterns and remote control
  * [punk-app](https://github.com/felipegatoloko10/punk-app) - PUNK Companion - Automação Total, Visão Remota e Telemetria para Android via Hermes Agent & Shizuku
  * [quickstop-android](https://github.com/EnormousKnob/quickstop-android) - Shizuku 安卓前台任务管理、悬浮窗和浏览计时器自动返回
@@ -1198,7 +1191,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [skydive-android](https://github.com/faridahmed6682-bussiness/skydive-android)
  * [skydive-fold-thai](https://github.com/hunterklewan/skydive-fold-thai) - Thai-localized Skydive Fold fork (Thai UI + Thai voice + Joyride cursor)
  * [slauncher](https://github.com/jimmylin-git/slauncher)
- * [snapswitch](https://github.com/Duy-D3v/snapswitch) - Ultra-lightweight zero-lag Windows-style Alt+Tab app switcher for Android tablets with glassmorphic live preview HUD and Shizuku support
  * [Spicy-Lyrics-Android-Extra](https://github.com/Kingexplosion707/Spicy-Lyrics-Android-Extra)
  * [SpotifyAuto](https://github.com/mateou8/SpotifyAuto) - 🎵 Clean Spotify display for small Android Auto screens — no audio sent to AndroidAuto (turn off screen BT audio) so you never fight two Bluetooth devices in your car.
  * [Stateprint-Git-for-Your-Android-Phone](https://github.com/Mohit007Jahan/Stateprint-Git-for-Your-Android-Phone) - Local-first, offline-first, verifiable configuration versioning for Android — powered by React Native `0.88.1`, Kotlin, Room + Android Keystore (`AES-256-GCM`), and Shizuku.
@@ -1212,6 +1204,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [TarjimPlay](https://github.com/albzazmostafa-ux/TarjimPlay) - Games translator
  * [TCL_NXTPAPER_E-Ink-Pre-Commitment-Mode](https://github.com/arazi-hash/TCL_NXTPAPER_E-Ink-Pre-Commitment-Mode) - Just like people hunt for old Pixels for unlimited storage, NXTPAPER phones hide the ultimate digital minimalism secret. This app unlocks the hardware switch for enforced Max Ink pre-commitment and eye-strain-free focus.
  * [Teleport](https://github.com/eldar2007mustafaev-ai/Teleport)
+ * [telesim](https://github.com/Apocalypsor/telesim)
  * [tether](https://github.com/aaronburt/tether)
  * [thai-clock-fix](https://github.com/justl3as/thai-clock-fix) - Android utility for configuring Thai SystemUI clock locale through Shizuku
  * [TinkerBox](https://github.com/wumingkj/TinkerBox)
@@ -1280,7 +1273,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [GT-30-Pro-Custom-Backlight](https://github.com/alphingj/GT-30-Pro-Custom-Backlight)
  * [HardenDroid](https://github.com/oddbyte/HardenDroid) - shizuku & dhizuku app to allow you to manage users without root
  * [Icy-Cheak](https://github.com/NotBlack777/Icy-Cheak)
- * [kdeconnect-android-shizuku-pre-fork-20261012](https://github.com/Batestinha/kdeconnect-android-shizuku-pre-fork-20261012) - Preserved repository before the 2026-10-12 fork migration. Active project: https://github.com/Batestinha/kdeconnect-android-shizuku
  * [kishi-controller-bridge](https://github.com/MohamedBechirMejri/kishi-controller-bridge) - Shizuku-powered Android bridge for controller-gated games and USB-C gamepads.
  * [limbuscompanylocalizer4android-shizuku](https://github.com/DannyLiTHEBEST/limbuscompanylocalizer4android-shizuku) - 边狱巴士 Shizuku 汉化助手
  * [mtbtool-android-app](https://github.com/h3nnes/mtbtool-android-app) - Perform bandlock and edit EFS NV items on qualcomm-based Xiaomi devices with root or root-backed Shizuku
@@ -1387,7 +1379,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [potential-octo-journey](https://github.com/chenuzi63-ctrl/potential-octo-journey)
  * [power-warden](https://github.com/mrun1corn/power-warden) - Flutter + Native Android watchdog to detect and diagnose runaway CPU threads and silent battery drain without root or a PC.
  * [Project-ia](https://github.com/mauricio-gamedev/Project-ia)
- * [Ramen-Time](https://github.com/PaulinoTech1/Ramen-Time) - Kiru-Kiru Ramen
  * [relay](https://github.com/chart21/relay) - Phone companion for AI coding agents (Claude Code, Codex, Antigravity) running in tmux on your own Linux desktop: sessions, chat, notifications, voice assistant, over SSH
  * [ReShizukuX](https://github.com/qianyumeng0228/ReShizukuX) - ReShizukuX - 基于 ShizukuX的增强版，集成 Xposed 模块引擎与 Shell 脚本模块系统
  * [rokid-rv101-research](https://github.com/zero2005x/rokid-rv101-research) - Rokid RV101 眼鏡 root 安全研究（CVE-2026-43499）+ 雙 Android 遙控拍攝系統 + ZeroLightRokid Desktop 工具
@@ -1490,6 +1481,7 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [Atlas-](https://github.com/buyukdereosman34-blip/Atlas-)
  * [auto-klicker](https://github.com/gladysevkola9999-svg/auto-klicker)
  * [AutoAcceptDriver](https://github.com/billu055/AutoAcceptDriver) - Native Android (Kotlin + Jetpack Compose) accessibility service to auto-accept qualifying Rapido, Uber Driver, and Ola Driver rides.
+ * [Autoclicker](https://github.com/Jellyboy128/Autoclicker)
  * [b13-mause-lite](https://github.com/joao00789/b13-mause-lite) - B13 mause lite - mapeador de mouse com Shizuku, sistema de mouse reconstruido a partir de comportamento observavel
  * [Bang-Bang-IP](https://github.com/omi96bd-bot/Bang-Bang-IP)
  * [BatteryPowerMonitor_CloudBuild](https://github.com/jasondam2680/BatteryPowerMonitor_CloudBuild) - Test App Đo Công Suất Sạc
@@ -1501,8 +1493,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [CallSync](https://github.com/CodeCLS/CallSync) - Android app: ask-to-record phone calls, transcribe (DE/EN) with Deepgram, save to Notion
  * [ClassCalender](https://github.com/jshhe/ClassCalender) - Flutter Android class schedule app with school .xls timetable import, live notifications, and rear-screen display.
  * [ClipGuard](https://github.com/Kamruzzaman-Milton/ClipGuard) - Enable Clipboard Access easily
- * [clipsync-lab](https://github.com/harshp2008/clipsync-lab)
- * [cncord](https://github.com/joxi1234322/cncord)
  * [ColorBlendr-KernelSU-64bit](https://github.com/shreyagarwal72/ColorBlendr-KernelSU-64bit) - ColorBlendr KernelSU 64-bit (arm64-v8a) build
  * [console_simple_settings_app](https://github.com/Cowlsly/console_simple_settings_app) - This is a simple settings UI and app, it can be applied to all of our apps and our website Cowlsly.com, these settings will give any user basic control over things like volume and colour tint over its own panels; it will also act as an identified for the cowlsly authenticator. console, but that is ab
  * [control](https://github.com/SmallThingz/control) - Remote Control for Android and Linux
@@ -1543,7 +1533,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [game-space](https://github.com/kandarlubis31/game-space) - Aplikasi Android pengelola whitelist aplikasi
  * [gamebooster-](https://github.com/kaorymode-stack/gamebooster-)
  * [GameOverlay](https://github.com/Osinter777/GameOverlay) - Сделанный на коленках чит на игру Free Fire.
- * [GhostLock-F956U](https://github.com/xtaelv/GhostLock-F956U)
  * [ghostlock-spinel](https://github.com/t0xic22/ghostlock-spinel)
  * [GlobalMockGps](https://github.com/laozishinidie/GlobalMockGps) - Android 16 免 Root 全局模拟定位工具：双底图无损纠偏、多源免费搜地名、Shizuku 授权与防回弹保活
  * [gracie-island](https://github.com/Sabrina-Moonlight/gracie-island)
@@ -1555,7 +1544,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [ims](https://github.com/Dimuthnilanjana/ims)
  * [JANUS-KSU-kaixin-yili](https://github.com/zhaoxuya520/JANUS-KSU-kaixin-yili) - JANUS-KSU + KaixinSU for Xiaomi yili/prague (CVE-2026-99491)
  * [JARVIS](https://github.com/cardenaspiero255-lang/JARVIS)
- * [jarvis-android](https://github.com/hakimouDZ/jarvis-android)
  * [Kaikagent](https://github.com/Kirakyou/Kaikagent)
  * [killibre](https://github.com/joshuacox/killibre) - kill libre alerts
  * [killNet](https://github.com/elhittiabdel-25/killNet)
@@ -1595,7 +1583,6 @@ Entries are sorted by name and grouped into a separate category if the attached 
  * [onan-sentinel-android](https://github.com/lainankai638-create/onan-sentinel-android)
  * [oneui-island-](https://github.com/ahmedrafayet44-pixel/oneui-island-)
  * [op13-cve-2026-64560](https://github.com/000999888111/op13-cve-2026-64560)
- * [OpenAPP_new](https://github.com/iam-mahadi/OpenAPP_new) - OpenApp
  * [OpenTV-solucion-a-TV-Box-stick](https://github.com/Monkey-D-Laion022/OpenTV-solucion-a-TV-Box-stick)
  * [overseer](https://github.com/becksclair/overseer) - Persona-agnostic realtime voice runtime for BexOS
  * [perfomance-booster](https://github.com/renato186a1/perfomance-booster)
